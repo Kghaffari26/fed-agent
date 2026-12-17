@@ -68,3 +68,4 @@
 {"ts": "2026-12-15T11:13:02Z", "kind": "run", "agent": "macro", "run_id": "2026-12-15T11-13-01Z-5110c7", "status": "failed", "calls": 0, "run_usd": 0.0}
 {"ts": "2026-12-16T06:54:55Z", "kind": "run", "agent": "macro", "run_id": "2026-12-16T06-54-54Z-32a894", "status": "failed", "calls": 0, "run_usd": 0.0}
 {"ts": "2026-12-16T22:04:58Z", "kind": "run", "agent": "macro", "run_id": "2026-12-16T22-04-57Z-dff16c", "status": "failed", "calls": 0, "run_usd": 0.0}
+{"ts": "2026-12-17T18:51:50Z", "kind": "run", "agent": "macro", "run_id": "2026-12-17T18-51-49Z-1e8d22", "status": "failed", "calls": 0, "run_usd": 0.0}
